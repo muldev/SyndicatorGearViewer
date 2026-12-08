@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Syndicator Gear Viewer
+## Notes: Read-only equipped gear viewer
+## Version: 0.2.1
+## Dependencies: Syndicator
+## OptionalDeps: EllesmereUI, EllesmereUIBlizzardSkin, EllesmereUIDataBars
+SyndicatorGearViewer.lua
